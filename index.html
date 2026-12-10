@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#080d12" />
+    <meta name="description" content="Protótipo de jogo 3D de mundo aberto." />
+    <title>Distrito Zero — Mundo Aberto</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="loading" class="loading"><div class="loader"></div><span>CARREGANDO CIDADE</span></div>
+      <div id="hud">
+        <div class="brand"><span class="brand-mark">DZ</span><span>DISTRITO <b>ZERO</b></span></div>
+        <div class="status"><span class="status-dot"></span> MODO LIVRE <span id="clock">09:41</span></div>
+        <div class="help"><b>W A S D</b> mover <i></i> <b>SHIFT</b> correr <i></i> <b>MOUSE</b> câmera</div>
+        <div class="mobile-hint">Arraste para olhar · use o controle para andar</div>
+      </div>
+      <div id="crosshair"></div>
+      <div id="mobile-controls">
+        <div id="joystick"><div id="stick"></div></div>
+        <button id="look-mode" aria-label="Alternar câmera">◉</button>
+      </div>
+      <div id="toast">Explore a cidade.</div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
