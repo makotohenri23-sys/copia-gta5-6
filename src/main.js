@@ -140,7 +140,7 @@ function animate(){
     const dz=(-Math.cos(angle)*f-Math.sin(angle)*s)*speed*dt;
     player.position.x+=dx;player.position.z+=dz;
     player.rotation.y=Math.atan2(dx,dz);
-    const swing=Math.sin(performance.now()*.012)*(running?.65:.38);
+    const swing=Math.sin(performance.now()*.012)*((running ? .65 : .38));
     legs[0].rotation.x=swing;legs[1].rotation.x=-swing;
   }else{legs[0].rotation.x*=.8;legs[1].rotation.x*=.8}
   cameraTarget.set(player.position.x,player.position.y+1.45,player.position.z);
